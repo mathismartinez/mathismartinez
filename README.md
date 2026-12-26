@@ -17,6 +17,8 @@ La plupart de ces contributions sont dans des dépôts privés d'équipe. Voici 
 | **[Galdur UI](https://github.com/Galdur-Studio/galdur-ui)** | 58 commits sur 81 | Bibliothèque libre : composants, thème, rendu à environ 120 images par seconde contre 94 pour l'inventaire créatif |
 | **[Lucarne](https://mathismartinez.github.io/projets/lucarne.html)** | Application mobile et CI/CD | Télécommande Android, appairage sécurisé, paquets Linux et Windows |
 
+À Epitech, j'ai aussi participé en équipe à **[AssetBroker](https://github.com/AssetBroker)**, une plateforme pour équipes de pentest, à un outil de **[threat hunting](https://mathismartinez.github.io/projets/epitech.html)** qui génère des chemins d'attaque, et à un déploiement complet sur Kubernetes.
+
 ## Ce que je sais faire
 
 **Sécuriser une chaîne de livraison.** Triage de vulnérabilités assisté par IA, scans dynamiques automatisés, pentest et renouvellement automatique des certificats, pendant dix mois chez Cecurity.
