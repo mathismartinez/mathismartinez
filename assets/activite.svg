@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 276" role="img" aria-label="1 361 contributions en un an, 81 jours actifs">
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.t{font-size:24px;font-weight:700;fill:#17212b}.s{font-size:15px;fill:#52606d}
+.b{fill:#0a6650}.n{font-size:13px;font-weight:600;fill:#17212b;text-anchor:middle}
+.m{font-size:13px;fill:#52606d;text-anchor:middle}.l{stroke:#d5dce2}
+@media (prefers-color-scheme:dark){.t,.n{fill:#e6edf3}.s,.m{fill:#9aa7b4}.b{fill:#3fae8d}.l{stroke:#30363d}}
+</style>
+<text class="t" x="24" y="34">1 361 contributions en un an</text>
+<text class="s" x="24" y="60">81 jours actifs. Mois le plus chargé : juillet, avec 346 contributions.</text>
+<line class="l" x1="24" x2="816" y1="236.5" y2="236.5"/>
+<rect class="b" x="30.0" y="223" width="54.0" height="13" rx="3"/>
+<text class="n" x="57.0" y="215">38</text>
+<text class="m" x="57.0" y="258">janv.</text>
+<rect class="b" x="96.0" y="225" width="54.0" height="11" rx="3"/>
+<text class="n" x="123.0" y="217">33</text>
+<text class="m" x="123.0" y="258">févr.</text>
+<rect class="b" x="162.0" y="222" width="54.0" height="14" rx="3"/>
+<text class="n" x="189.0" y="214">41</text>
+<text class="m" x="189.0" y="258">mars</text>
+<rect class="b" x="228.0" y="184" width="54.0" height="52" rx="3"/>
+<text class="n" x="255.0" y="176">149</text>
+<text class="m" x="255.0" y="258">avr.</text>
+<rect class="b" x="294.0" y="233" width="54.0" height="3" rx="3"/>
+<text class="n" x="321.0" y="225">1</text>
+<text class="m" x="321.0" y="258">mai</text>
+<rect class="b" x="360.0" y="233" width="54.0" height="3" rx="3"/>
+<text class="n" x="387.0" y="225">9</text>
+<text class="m" x="387.0" y="258">juin</text>
+<rect class="b" x="426.0" y="116" width="54.0" height="120" rx="3"/>
+<text class="n" x="453.0" y="108">346</text>
+<text class="m" x="453.0" y="258">juil.</text>
+<rect class="b" x="492.0" y="149" width="54.0" height="87" rx="3"/>
+<text class="n" x="519.0" y="141">250</text>
+<text class="m" x="519.0" y="258">août</text>
+<rect class="b" x="558.0" y="206" width="54.0" height="30" rx="3"/>
+<text class="n" x="585.0" y="198">87</text>
+<text class="m" x="585.0" y="258">sept.</text>
+<rect class="b" x="624.0" y="208" width="54.0" height="28" rx="3"/>
+<text class="n" x="651.0" y="200">81</text>
+<text class="m" x="651.0" y="258">oct.</text>
+<rect class="b" x="690.0" y="198" width="54.0" height="38" rx="3"/>
+<text class="n" x="717.0" y="190">110</text>
+<text class="m" x="717.0" y="258">nov.</text>
+<rect class="b" x="756.0" y="161" width="54.0" height="75" rx="3"/>
+<text class="n" x="783.0" y="153">216</text>
+<text class="m" x="783.0" y="258">déc.</text>
+</svg>
